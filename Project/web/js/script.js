@@ -206,7 +206,7 @@ yInput.addEventListener('input', function(){
 });
 
 rInput.addEventListener('input', function(){
-    redraw
+    redraw()
     localStorage.setItem(keyR, rInput.value)
 });
  

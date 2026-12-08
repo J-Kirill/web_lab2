@@ -2,6 +2,7 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <title>Лабораторная работа 2</title>
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/layout.css">
@@ -59,6 +60,15 @@
     </td>
   </tr>
 </table>
-<script src="js/script.js"></script>
-</body>
+<script src="js/dom-polyfill.js"></script>
+
+<script>
+!function(){var d=document,c=d.createElement('script');if(!('noModule'in c)&&'onbeforeload'in c){var s=!1;d.addEventListener('beforeload',function(e){if(e.target===c)s=!0;else if(!e.target.hasAttribute('nomodule')||!s)return;e.preventDefault()},!0);c.type='module';c.src='.';d.head.appendChild(c);c.remove()}}();
+</script>
+
+<script nomodule src="js/core-js.js"></script>
+<script nomodule src="js/fetch.js"></script>
+<script nomodule src="js/script.legacy.js"></script>
+
+<script type="module" src="js/script.js"></script></body>
 </html>
